@@ -105,7 +105,24 @@
       "lat": 24.9953546,
       "lon": 121.5861491,
       "id": "a_mvgezyr2u3p9"
+    },
+    {
+      "type": "dining",
+      "region": "",
+      "title": "貓啊貓咖+君沐閣酒吧",
+      "date": "2027-01-16",
+      "location": "苗栗",
+      "start": "13:00",
+      "end": "",
+      "headcount": "已有5人",
+      "cost": "",
+      "status": "open",
+      "host": "朵朵",
+      "signup": "朵朵",
+      "note": "",
+      "raw": "",
+      "id": "a_mxvwv2vt0xq4"
     }
   ],
-  "updatedAt": "2026-10-26T13:08:37.085Z"
+  "updatedAt": "2026-12-20T13:57:57.089Z"
 }
