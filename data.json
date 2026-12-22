@@ -122,7 +122,24 @@
       "note": "",
       "raw": "",
       "id": "a_mxvwv2vt0xq4"
+    },
+    {
+      "type": "trip",
+      "region": "south",
+      "title": "嘉義",
+      "date": "2027-01-03",
+      "location": "福咖+絨毛玩偶工廠+三隻小豬農場",
+      "start": "12:00",
+      "end": "",
+      "headcount": "已有3人",
+      "cost": "",
+      "status": "open",
+      "host": "朵朵",
+      "signup": "",
+      "note": "",
+      "raw": "",
+      "id": "a_mxymqf7vglrk"
     }
   ],
-  "updatedAt": "2026-12-20T13:57:57.089Z"
+  "updatedAt": "2026-12-22T11:37:42.083Z"
 }
